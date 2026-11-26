@@ -1,0 +1,20 @@
+2026-11-25 08:00:01 INFO Server started on port 8000
+2026-11-25 08:00:02 INFO User 12 logged in
+2026-11-25 08:00:03 INFO Booking 101 created for user 12
+2026-11-25 08:00:04 WARNING Disk usage above 80%
+2026-11-25 08:00:05 INFO Payment 201 processed
+2026-11-25 08:00:06 ERROR Database connection failed
+2026-11-25 08:00:07 INFO Retrying database connection
+2026-11-25 08:00:08 ERROR Database connection failed
+2026-11-25 08:00:09 INFO Database connection restored
+2026-11-25 08:00:10 WARNING Slow query: bookings took 2400ms
+2026-11-25 08:00:11 INFO User 11 logged in
+2026-11-25 08:00:12 ERROR Payment gateway timeout
+2026-11-25 08:00:13 INFO Payment 202 processed
+2026-11-25 08:00:14 ERROR Database connection failed
+2026-11-25 08:00:15 INFO Booking 102 created for user 11
+2026-11-25 08:00:16 INFO User 12 logged out
+2026-11-25 08:00:17 WARNING Disk usage above 80%
+2026-11-25 08:00:18 INFO Daily backup completed
+this line does not follow the format
+2026-11-25 08:00:19 DEBUG Cache cleared
